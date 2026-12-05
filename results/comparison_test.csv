@@ -1,0 +1,15 @@
+,Metode,Kelompok,MAE,RMSE,MAPE (%),Catatan
+1,Holt-Winters multiplikatif,Klasik,2.651,3.476,2.544,
+2,"Holt-Winters aditif, damped",Klasik,2.858,3.669,2.746,
+3,Holt-Winters aditif,Klasik,2.89,3.71,2.782,
+4,"SARIMA(1, 0, 0)(1, 1, 1, 12)",ARIMA,3.134,4.097,2.988,
+5,Seasonal naive (pembanding),Klasik,3.33,4.425,3.213,
+6,Regresi tren + dummy bulan (pembanding),Klasik,3.489,4.474,3.294,
+7,"MLP (window=24, hidden=32)",Soft computing,3.753,4.679,3.616,rata-rata error 3 run
+8,"ARIMA(3, 1, 2) non-musiman (pembanding)",ARIMA,3.594,4.722,3.442,
+9,"LSTM (window=24, hidden=32)",Soft computing,4.118,5.323,3.939,rata-rata error 3 run
+10,Moving average (n=12),Klasik,8.823,10.417,8.716,
+11,Regresi tren linear,Klasik,8.822,10.799,8.528,
+12,Holt (trend-adjusted),Klasik,9.527,10.867,9.381,
+13,Naive,Klasik,9.527,10.868,9.381,
+14,SES,Klasik,9.527,10.868,9.381,

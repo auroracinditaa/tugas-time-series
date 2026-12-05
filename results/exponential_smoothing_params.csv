@@ -1,0 +1,6 @@
+Model,α,β,γ,φ,AIC (latih),SSE (latih)
+SES,1.0,,,,843.7551,15233.0056
+Holt (trend-adjusted),1.0,0.0,,,847.7538,15232.9007
+Holt-Winters aditif,0.4396,0.0,0.0,,412.1934,1390.8489
+Holt-Winters multiplikatif,0.4671,0.0,0.0,,406.1278,1347.5959
+"Holt-Winters aditif, damped",0.4117,0.0,0.0,0.8,406.3822,1335.4

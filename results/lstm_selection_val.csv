@@ -1,0 +1,3 @@
+window,hidden,val_RMSE_mean,val_RMSE_std,best_epoch_mean
+24,32,3.243,0.209,204.667
+24,16,3.325,0.133,283.333

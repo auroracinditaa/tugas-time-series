@@ -1,0 +1,5 @@
+,MAE,MAE,RMSE,RMSE,MAPE (%),MAPE (%)
+,mean,std,mean,std,mean,std
+Model,,,,,,
+LSTM,4.118,0.195,5.323,0.242,3.939,0.197
+MLP,3.753,0.763,4.679,0.837,3.616,0.739
